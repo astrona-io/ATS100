@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://astrona.io/courses/harbor">
+    <img src="https://astrona.io/courses/harbor/domains/ATS100.svg" alt="ATS100: Architecture, Installation & Harbor CLI Basics, part of the Harbor course on Astrona" width="100%">
+  </a>
+</p>
+
 # ATS100 — Architecture, Installation & Harbor CLI Basics (Harbor)
 
 Course material for the **Architecture, Installation & Harbor CLI Basics**
